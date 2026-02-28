@@ -1,0 +1,15 @@
+# 日志
+logs/
+
+# 输出
+output/
+
+# 状态文件
+tasks.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
