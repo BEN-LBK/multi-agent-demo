@@ -1,7 +1,7 @@
 # 日志
 logs/
 
-# 输出
+# 输出（生成的项目）
 output/
 
 # 状态文件
@@ -10,6 +10,9 @@ tasks.json
 # Python
 __pycache__/
 *.py[cod]
+
+# 备份文件
+*.bak
 
 # macOS
 .DS_Store
